@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Foodie — Delicious food delivered fast to your door. Order burgers, pizza, sushi and more.">
+  <title>Bhukkhad. — Delicious Food Delivered</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- Site CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER & NAVIGATION
+       ============================================================ -->
+  <header id="main-header">
+    <div class="wrapper">
+      <nav>
+        <!-- Logo -->
+        <a href="#hero" class="nav-logo">Bhukkhad<span>.</span></a>
+
+        <!-- Desktop nav links -->
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#reviews">About Us</a></li>
+          <li><a href="#newsletter">Contacts</a></li>
+        </ul>
+
+        <!-- Right side actions -->
+        <div class="nav-right">
+          <!-- Cart button with badge -->
+          <button class="cart-btn" id="cart-toggle-btn" aria-label="Open cart">
+            <i class="fas fa-shopping-bag"></i>
+            <span class="cart-badge" id="cart-badge">0</span>
+          </button>
+
+          <!-- Sign In button (hidden on mobile) -->
+          <button class="btn btn-primary signin-btn" id="signin-open-btn">Sign In</button>
+
+          <!-- Hamburger for mobile -->
+          <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <nav class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <a href="#hero">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#services">Services</a>
+    <a href="#reviews">About Us</a>
+    <a href="#newsletter">Contacts</a>
+  </nav>
+
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section class="hero" id="hero">
+    <div class="wrapper">
+      <div class="hero-inner">
+
+        <!-- Left: Text content -->
+        <div class="hero-text">
+          <div class="hero-eyebrow">
+            <i class="fas fa-star"></i>
+            Rated #1 Food Delivery App 2024
+          </div>
+
+          <h1 class="hero-title">
+            Enjoy Your
+            <span class="highlight">Delicious</span>
+            Food
+          </h1>
+
+          <p class="hero-desc">
+            Hot, fresh, and straight to your door. Discover hundreds of restaurants
+            in your city and get your favourite meals delivered in under 30 minutes.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">
+              <i class="fas fa-utensils"></i>
+              Order Now
+            </a>
+            <a href="#services" class="btn btn-outline">
+              How it works
+            </a>
+          </div>
+
+          <!-- Quick stats -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num">500+</span>
+              <span class="stat-label">Restaurants</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">50k+</span>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">30 min</span>
+              <span class="stat-label">Avg Delivery</span>
+            </div>
+          </div>
+
+
+        </div>
+
+        <!-- Right: Hero image with blob shape -->
+        <div class="hero-image" aria-hidden="true">
+          <div class="hero-image-blob">
+            <img
+              src="https://images.unsplash.com/photo-1526367790999-0150786686a2?w=600&h=700&fit=crop&crop=center"
+              alt="Delivery person with food"
+            >
+          </div>
+
+          <!-- Floating badges -->
+          <div class="float-badge badge-1">
+            <i class="fas fa-clock"></i>
+            <div>
+              <strong style="display:block;font-size:12px">Free Delivery</strong>
+              <span style="font-size:11px;color:var(--text-muted)">Orders over $25</span>
+            </div>
+          </div>
+
+          <div class="float-badge badge-2">
+            <i class="fas fa-fire-flame-curved"></i>
+            <div>
+              <strong style="display:block;font-size:12px">Hot Right Now</strong>
+              <span style="font-size:11px;color:var(--text-muted)">Burgers 🍔</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SERVICES SECTION
+       ============================================================ -->
+  <section class="services" id="services">
+    <div class="wrapper">
+      <div class="services-header">
+        <span class="section-label">How Does It Work</span>
+        <h2 class="section-title">Our Services</h2>
+        <p style="color:var(--text-muted);max-width:520px;margin:0 auto;font-size:16px;line-height:1.7">
+          Getting great food delivered is now easier than ever. Just three simple steps stand between you and your next meal.
+        </p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Card 1 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-mobile-screen"></i>
+          </div>
+          <h3>Easy to Order</h3>
+          <p>
+            Browse hundreds of menus right from your phone or browser.
+            Customise your order in just a few taps — it really is that simple.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-motorcycle"></i>
+          </div>
+          <h3>Fast Delivery</h3>
+          <p>
+            Our riders are always nearby. Most orders arrive in under 30 minutes
+            — because nobody likes waiting for their food.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fas fa-award"></i>
+          </div>
+          <h3>Best Quality</h3>
+          <p>
+            We partner only with top-rated restaurants so every bite meets
+            our high standards for freshness, taste, and presentation.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       POPULAR MENU SECTION
+       ============================================================ -->
+  <section class="menu" id="menu">
+    <div class="wrapper">
+      <div class="menu-header">
+        <div>
+          <span class="section-label">The Most Popular</span>
+          <h2 class="section-title">Our Menu</h2>
+        </div>
+        <a href="#" class="btn btn-outline">
+          View All <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <!-- Cards injected by JavaScript from products.json -->
+      <div class="menu-grid" id="menu-grid">
+        <!-- Dynamic content loaded here -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       REVIEWS SECTION (Swiper.js)
+       ============================================================ -->
+  <section class="reviews" id="reviews">
+    <div class="wrapper">
+      <div class="reviews-header">
+        <span class="section-label">What They Say</span>
+        <h2 class="section-title">Customer Reviews</h2>
+        <p style="color:var(--text-muted);max-width:480px;margin:0 auto;font-size:16px;line-height:1.7">
+          Don't take our word for it — here's what our community of food lovers say about their experience.
+        </p>
+      </div>
+
+      <div class="reviews-swiper-wrap">
+        <!-- Swiper container -->
+        <div class="swiper reviews-swiper">
+          <div class="swiper-wrapper">
+
+            <!-- Review 1 -->
+            <div class="swiper-slide">
+              <div class="review-card">
+                <div class="review-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                  Absolutely incredible! The food arrived hot and the packaging was super neat.
+                  I ordered the Double Beef Burger and it tasted just like eating in the restaurant.
+                </p>
+                <div class="reviewer">
+                  <img class="reviewer-img"
+                    src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop"
+                    alt="Sarah Mitchell">
+                  <div>
+                    <div class="reviewer-name">Sarah Mitchell</div>
+                    <div class="reviewer-title">Food Enthusiast, New York</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="swiper-slide">
+              <div class="review-card">
+                <div class="review-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-stroke"></i>
+                </div>
+                <p class="review-text">
+                  Fastest delivery I've ever experienced. Ordered at 7 PM and it was at my door
+                  by 7:22. The pizza was still crispy! Will definitely order again this week.
+                </p>
+                <div class="reviewer">
+                  <img class="reviewer-img"
+                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop"
+                    alt="James Kowalski">
+                  <div>
+                    <div class="reviewer-name">James Kowalski</div>
+                    <div class="reviewer-title">Regular Customer, Chicago</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="swiper-slide">
+              <div class="review-card">
+                <div class="review-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                  The sushi platter was restaurant-quality. I was sceptical about ordering
+                  sushi for delivery but Foodie absolutely proved me wrong. Perfectly fresh.
+                </p>
+                <div class="reviewer">
+                  <img class="reviewer-img"
+                    src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop"
+                    alt="Priya Nair">
+                  <div>
+                    <div class="reviewer-name">Priya Nair</div>
+                    <div class="reviewer-title">Food Blogger, San Francisco</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 4 -->
+            <div class="swiper-slide">
+              <div class="review-card">
+                <div class="review-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                  The app is so smooth and the live tracking feature is genius. I knew exactly
+                  where my driver was the whole time. The tacos were fantastic too!
+                </p>
+                <div class="reviewer">
+                  <img class="reviewer-img"
+                    src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop"
+                    alt="Marcus Diaz">
+                  <div>
+                    <div class="reviewer-name">Marcus Diaz</div>
+                    <div class="reviewer-title">Tech Professional, Austin</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Review 5 -->
+            <div class="swiper-slide">
+              <div class="review-card">
+                <div class="review-stars">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-stroke"></i>
+                </div>
+                <p class="review-text">
+                  Best food delivery service in my city, hands down. Customer support
+                  is excellent too — they quickly sorted a mix-up in my order at no extra charge.
+                </p>
+                <div class="reviewer">
+                  <img class="reviewer-img"
+                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop"
+                    alt="Amara Jones">
+                  <div>
+                    <div class="reviewer-name">Amara Jones</div>
+                    <div class="reviewer-title">Loyal Customer, Miami</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- /.swiper-wrapper -->
+
+          <!-- Swiper pagination dots -->
+          <div class="swiper-pagination"></div>
+        </div><!-- /.swiper -->
+
+        <!-- Custom navigation arrows -->
+        <div class="swiper-nav">
+          <button class="swiper-btn swiper-prev" aria-label="Previous review">
+            <i class="fas fa-arrow-left"></i>
+          </button>
+          <button class="swiper-btn swiper-next" aria-label="Next review">
+            <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       APP DOWNLOAD BANNER
+       ============================================================ -->
+  <section class="app-banner" id="app">
+    <div class="wrapper">
+      <div class="app-banner-inner">
+
+        <!-- Phone mockup image -->
+        <div class="app-phone">
+          <img
+            src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=300&h=500&fit=crop"
+            alt="Foodie app on mobile phone"
+          >
+        </div>
+
+        <!-- Text & CTA -->
+        <div class="app-text">
+          <span class="section-label">Mobile App</span>
+          <h2 class="section-title">Get the App &amp; Order Anywhere</h2>
+          <p>
+            Download the Foodie app for an even smoother experience.
+            Track your delivery live, discover daily deals, and reorder
+            your favourites in seconds — all from your pocket.
+          </p>
+          <div class="app-stores">
+            <a href="#" class="app-store-btn" aria-label="Download on App Store">
+              <i class="fa-brands fa-apple"></i>
+              <div class="app-store-text">
+                <small>Download on the</small>
+                <strong>App Store</strong>
+              </div>
+            </a>
+            <a href="#" class="app-store-btn" aria-label="Get it on Google Play">
+              <i class="fa-brands fa-google-play"></i>
+              <div class="app-store-text">
+                <small>Get it on</small>
+                <strong>Google Play</strong>
+              </div>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       NEWSLETTER SUBSCRIBE
+       ============================================================ -->
+  <section class="newsletter" id="newsletter">
+    <div class="wrapper">
+      <div class="newsletter-inner">
+        <span class="section-label">Stay in the Loop</span>
+        <h2 class="section-title">Subscribe to Our Newsletter</h2>
+        <p>
+          Get the latest deals, new restaurant partners, and exclusive discounts
+          delivered straight to your inbox. No spam, ever.
+        </p>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <input
+            type="email"
+            placeholder="Enter your email address..."
+            aria-label="Email address"
+            required
+          >
+          <button type="submit" class="btn btn-primary">
+            Subscribe <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer id="footer">
+    <div class="wrapper">
+      <div class="footer-grid">
+
+        <!-- Column 1: Brand -->
+        <div class="footer-col">
+          <a href="#hero" class="footer-logo">Foodie<span>.</span></a>
+          <p>
+            Making great food accessible to everyone, one delivery at a time.
+            Your hunger is our mission.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Column 2: Our Menu -->
+        <div class="footer-col">
+          <h4>Our Menu</h4>
+          <ul>
+            <li><a href="#">Special Offers</a></li>
+            <li><a href="#">Most Popular</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Seasonal Picks</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Company -->
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">Why Foodie</a></li>
+            <li><a href="#">Partner with Us</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">About Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Support -->
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Account</a></li>
+            <li><a href="#">Support Centre</a></li>
+            <li><a href="#">Feedback</a></li>
+            <li><a href="#">Contacts</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Footer bottom bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2024 <span>Bhukkhad.</span> All rights reserved.</p>
+        <p>Made with <span>♥</span> for food lovers everywhere.</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       CART SIDEBAR (slide-out)
+       ============================================================ -->
+  <!-- Overlay (click to close) -->
+  <div class="cart-overlay" id="cart-overlay" aria-hidden="true"></div>
+
+  <!-- Cart sidebar panel -->
+  <aside class="cart-sidebar" id="cart-sidebar" aria-label="Shopping cart" role="dialog">
+
+    <!-- Cart header -->
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-bag" style="margin-right:10px;color:var(--accent-deep)"></i>Your Cart</h3>
+      <button class="cart-close-btn" id="cart-close-btn" aria-label="Close cart">
+        <i class="fas fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Cart items list -->
+    <div class="cart-items" id="cart-items">
+      <!-- Populated by JavaScript -->
+    </div>
+
+    <!-- Cart footer: total & buttons -->
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span class="cart-total-label">Total</span>
+        <span class="cart-total-price" id="cart-total">$0.00</span>
+      </div>
+      <div class="cart-actions">
+        <button class="btn btn-outline" id="cart-close-btn-footer" onclick="document.getElementById('cart-close-btn').click()">
+          <i class="fas fa-xmark"></i> Close
+        </button>
+        <button class="btn btn-primary" id="checkout-btn">
+          Checkout <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <!-- ============================================================
+       SIGN IN MODAL
+       ============================================================ -->
+  <div class="modal-overlay" id="signin-overlay" aria-hidden="true">
+    <div class="modal" id="signin-modal" role="dialog" aria-labelledby="signin-title">
+      <button class="modal-close" id="signin-close-btn" aria-label="Close"><i class="fas fa-xmark"></i></button>
+
+      <div class="modal-brand">
+        <span class="modal-logo">Bhukkhad<span>.</span></span>
+        <p>Welcome back! Sign in to continue.</p>
+      </div>
+
+      <form class="modal-form" id="signin-form" novalidate>
+        <div class="form-group">
+          <label for="signin-email">Email Address</label>
+          <div class="input-wrap">
+            <i class="fas fa-envelope"></i>
+            <input type="email" id="signin-email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+          <span class="field-error" id="email-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="signin-password">Password</label>
+          <div class="input-wrap">
+            <i class="fas fa-lock"></i>
+            <input type="password" id="signin-password" placeholder="Enter your password" autocomplete="current-password" required>
+            <button type="button" class="toggle-password" id="toggle-pw" aria-label="Show/hide password">
+              <i class="fas fa-eye"></i>
+            </button>
+          </div>
+          <span class="field-error" id="pw-error"></span>
+        </div>
+        <div class="form-row">
+          <label class="checkbox-label">
+            <input type="checkbox" id="remember-me"> Remember me
+          </label>
+          <a href="#" class="forgot-link">Forgot password?</a>
+        </div>
+        <button type="submit" class="btn btn-primary modal-submit">
+          Sign In <i class="fas fa-arrow-right"></i>
+        </button>
+        <p class="modal-footer-text">Don't have an account? <a href="#" id="switch-to-signup">Sign up free</a></p>
+      </form>
+
+      <!-- Sign Up panel (toggled) -->
+      <form class="modal-form" id="signup-form" novalidate style="display:none">
+        <div class="form-group">
+          <label for="signup-name">Full Name</label>
+          <div class="input-wrap">
+            <i class="fas fa-user"></i>
+            <input type="text" id="signup-name" placeholder="Your full name" required>
+          </div>
+          <span class="field-error" id="name-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="signup-email">Email Address</label>
+          <div class="input-wrap">
+            <i class="fas fa-envelope"></i>
+            <input type="email" id="signup-email" placeholder="you@example.com" required>
+          </div>
+          <span class="field-error" id="signup-email-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="signup-password">Password</label>
+          <div class="input-wrap">
+            <i class="fas fa-lock"></i>
+            <input type="password" id="signup-password" placeholder="Create a password" required>
+          </div>
+          <span class="field-error" id="signup-pw-error"></span>
+        </div>
+        <button type="submit" class="btn btn-primary modal-submit">
+          Create Account <i class="fas fa-arrow-right"></i>
+        </button>
+        <p class="modal-footer-text">Already have an account? <a href="#" id="switch-to-signin">Sign in</a></p>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       CHECKOUT MODAL
+       ============================================================ -->
+  <div class="modal-overlay" id="checkout-overlay" aria-hidden="true">
+    <div class="modal modal-wide" id="checkout-modal" role="dialog" aria-labelledby="checkout-title">
+      <button class="modal-close" id="checkout-modal-close" aria-label="Close"><i class="fas fa-xmark"></i></button>
+
+      <!-- Step indicator -->
+      <div class="checkout-steps">
+        <div class="step active" data-step="1"><span>1</span> Delivery</div>
+        <div class="step-divider"></div>
+        <div class="step" data-step="2"><span>2</span> Payment</div>
+        <div class="step-divider"></div>
+        <div class="step" data-step="3"><span>3</span> Confirm</div>
+      </div>
+
+      <!-- Step 1: Delivery details -->
+      <div class="checkout-step-panel" id="step-1">
+        <h3 class="checkout-step-title">Delivery Details</h3>
+        <form class="modal-form checkout-form" id="delivery-form" novalidate>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="co-fname">First Name</label>
+              <div class="input-wrap">
+                <i class="fas fa-user"></i>
+                <input type="text" id="co-fname" placeholder="John" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="co-lname">Last Name</label>
+              <div class="input-wrap">
+                <i class="fas fa-user"></i>
+                <input type="text" id="co-lname" placeholder="Doe" required>
+              </div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="co-email">Email</label>
+            <div class="input-wrap">
+              <i class="fas fa-envelope"></i>
+              <input type="email" id="co-email" placeholder="you@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="co-phone">Phone Number</label>
+            <div class="input-wrap">
+              <i class="fas fa-phone"></i>
+              <input type="tel" id="co-phone" placeholder="+1 555 000 0000" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="co-address">Delivery Address</label>
+            <div class="input-wrap">
+              <i class="fas fa-map-marker-alt"></i>
+              <input type="text" id="co-address" placeholder="123 Main Street, Apt 4B" required>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="co-city">City</label>
+              <div class="input-wrap">
+                <i class="fas fa-city"></i>
+                <input type="text" id="co-city" placeholder="New York" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="co-zip">ZIP Code</label>
+              <div class="input-wrap">
+                <i class="fas fa-hashtag"></i>
+                <input type="text" id="co-zip" placeholder="10001" required>
+              </div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="co-notes">Delivery Notes <span style="opacity:.5;font-weight:400">(optional)</span></label>
+            <div class="input-wrap">
+              <i class="fas fa-note-sticky"></i>
+              <input type="text" id="co-notes" placeholder="Leave at door, ring bell, etc.">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary modal-submit">
+            Continue to Payment <i class="fas fa-arrow-right"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- Step 2: Payment -->
+      <div class="checkout-step-panel" id="step-2" style="display:none">
+        <h3 class="checkout-step-title">Payment Details</h3>
+        <form class="modal-form checkout-form" id="payment-form" novalidate>
+          <!-- Card type selector -->
+          <div class="card-types">
+            <button type="button" class="card-type-btn active" data-type="card">
+              <i class="fas fa-credit-card"></i> Card
+            </button>
+            <button type="button" class="card-type-btn" data-type="paypal">
+              <i class="fa-brands fa-paypal"></i> PayPal
+            </button>
+            <button type="button" class="card-type-btn" data-type="apple">
+              <i class="fa-brands fa-apple"></i> Apple Pay
+            </button>
+          </div>
+
+          <div id="card-fields">
+            <div class="form-group">
+              <label for="co-cardname">Name on Card</label>
+              <div class="input-wrap">
+                <i class="fas fa-user"></i>
+                <input type="text" id="co-cardname" placeholder="John Doe" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="co-cardnum">Card Number</label>
+              <div class="input-wrap">
+                <i class="fas fa-credit-card"></i>
+                <input type="text" id="co-cardnum" placeholder="1234 5678 9012 3456" maxlength="19" required>
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="co-expiry">Expiry Date</label>
+                <div class="input-wrap">
+                  <i class="fas fa-calendar"></i>
+                  <input type="text" id="co-expiry" placeholder="MM / YY" maxlength="7" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="co-cvv">CVV</label>
+                <div class="input-wrap">
+                  <i class="fas fa-shield-halved"></i>
+                  <input type="text" id="co-cvv" placeholder="•••" maxlength="4" required>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="alt-payment-msg" style="display:none">
+            <div style="text-align:center;padding:40px 0;color:var(--text-muted)">
+              <i class="fas fa-check-circle" style="font-size:40px;color:var(--accent-deep);display:block;margin-bottom:12px"></i>
+              You'll be redirected to complete payment after placing your order.
+            </div>
+          </div>
+
+          <!-- Order summary mini -->
+          <div class="order-summary">
+            <div class="order-summary-title">Order Summary</div>
+            <div id="checkout-summary-items"></div>
+            <div class="order-summary-row total">
+              <span>Total</span>
+              <span id="checkout-summary-total">$0.00</span>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary modal-submit">
+            Place Order <i class="fas fa-check"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- Step 3: Confirmation -->
+      <div class="checkout-step-panel" id="step-3" style="display:none">
+        <div class="order-confirmed">
+          <div class="confirmed-icon"><i class="fas fa-check"></i></div>
+          <h3>Order Placed!</h3>
+          <p>Thank you for your order. Your food is being prepared and will arrive soon.</p>
+          <div class="order-eta">
+            <i class="fas fa-motorcycle"></i>
+            Estimated delivery: <strong>25–35 minutes</strong>
+          </div>
+          <div class="order-id">Order #FD-<span id="order-number"></span></div>
+          <button class="btn btn-primary" id="done-btn">
+            Back to Menu <i class="fas fa-utensils"></i>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Site JS -->
+  <script src="main.js"></script>
+
+</body>
+</html>

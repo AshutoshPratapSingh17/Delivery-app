@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Double Beef Burger",
+    "price": "$12.00",
+    "priceNum": 12.00,
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop",
+    "tag": "Bestseller"
+  },
+  {
+    "id": 2,
+    "name": "Margherita Pizza",
+    "price": "$14.50",
+    "priceNum": 14.50,
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&h=300&fit=crop",
+    "tag": "Popular"
+  },
+  {
+    "id": 3,
+    "name": "Crispy Chicken Tacos",
+    "price": "$9.00",
+    "priceNum": 9.00,
+    "image": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400&h=300&fit=crop",
+    "tag": "New"
+  },
+  {
+    "id": 4,
+    "name": "Caesar Salad Bowl",
+    "price": "$8.50",
+    "priceNum": 8.50,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=300&fit=crop",
+    "tag": "Healthy"
+  },
+  {
+    "id": 5,
+    "name": "Pepperoni Pizza",
+    "price": "$15.00",
+    "priceNum": 15.00,
+    "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=400&h=300&fit=crop",
+    "tag": "Hot Deal"
+  },
+  {
+    "id": 6,
+    "name": "Sushi Platter",
+    "price": "$22.00",
+    "priceNum": 22.00,
+    "image": "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=400&h=300&fit=crop",
+    "tag": "Premium"
+  }
+]
